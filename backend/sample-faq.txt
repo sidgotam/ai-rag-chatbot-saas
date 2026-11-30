@@ -1,0 +1,9 @@
+Acme Support FAQ
+Q: What are your support hours?
+A: Support is available Monday to Friday, 9am to 6pm IST, by email and chat.
+Q: How do I reset my password?
+A: Click "Forgot password" on the login page, enter your email, and follow the reset link sent to you. The link expires after 24 hours.
+Q: What is the refund policy?
+A: You can request a full refund within 14 days of purchase if you have not used the premium features. Contact support with your order number.
+Q: How do I upgrade my plan?
+A: Go to Settings > Billing > Upgrade, choose a plan, and confirm payment. Your new plan starts immediately.
